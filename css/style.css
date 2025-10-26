@@ -1,0 +1,81 @@
+:root {
+    --primary-color: #0d6efd;
+}
+
+h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    border-bottom: 3px solid var(--primary-color);
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://lph.uniramalang.ac.id/wp-content/uploads/2023/04/gambar-gedung-unira-scaled.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+}
+
+.navbar-brand span {
+    color: var(--primary-color);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+    border-color: #0a58ca;
+}
+
+.text-primary {
+    color: var(--primary-color) !important;
+}
+
+.fa-stack-2x {
+    color: var(--primary-color);
+}
+
+footer a.text-white:hover {
+    text-decoration: underline !important;
+}
+
+.feature-icon-1 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    font-size: 2rem;
+    color: #fff;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+@media (max-width: 767.98px) {
+    .horizontal-scroll-mobile {
+        overflow-x: auto;
+        white-space: nowrap;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .horizontal-scroll-mobile .row {
+        flex-wrap: nowrap;
+    }
+
+    .horizontal-scroll-mobile .col-12 {
+        flex: 0 0 90%;
+        max-width: 90%;
+    }
+}
